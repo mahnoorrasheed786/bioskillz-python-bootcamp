@@ -1,4 +1,5 @@
- <!-- Animated Header -->
+ 
+<!-- Animated Header -->
 
 <div align="center">
 
@@ -8,18 +9,19 @@
 
 </div>
 
-💜 About This Repository
+## 💜 About This Repository
 
 Welcome to my Python Foundations learning repository!
 
-I'm Mahnoor Rasheed, a learner in the BioSkillz CodeStart – Python Foundations Program (Batch 01).
+I'm **Mahnoor Rasheed**, a learner in the **BioSkillz CodeStart – Python Foundations Program (Batch 01)**.
 
 This repository contains my weekly Python assignments, programming exercises, and practical coding activities. It represents my learning journey as I build a strong foundation in Python programming through consistent practice and hands-on experience.
 
 My goal is to understand programming concepts, write clean and organised code, and continuously improve my problem-solving skills.
 
-📂 Repository Structure
+## 📂 Repository Structure
 
+```text
 bioskillz-python-bootcamp/
 │
 ├── week-01/
@@ -40,86 +42,35 @@ bioskillz-python-bootcamp/
 │   └── mahnoor_rasheed_task_08.py
 │
 └── README.md
+```
+
+*Each week's folder contains the corresponding Python task files completed during the program.*
 
 The repository will be updated as I complete additional assignments and learning activities.
 
-🌸 Learning Progress
+## 🐍 Learning Progress
 
-Task
+| **Week** | **Focus** | **Progress** |
+| -------- | --------- | ------------ |
+| 01 | Python Fundamentals & Strings | 🟢 Completed |
+| 02 | Conditional Statements & Loops | 🟢 Completed |
+| 03 | Lists, Tuples, Dictionaries & Sets | 🟢 Completed |
+| 04 | Functions, Libraries, NumPy, pandas & Git/GitHub | 🟢 Completed |
 
-Topics Covered
-
-Status
-
-01
-
-Python Fundamentals
-
-🟣 Completed
-
-02
-
-Strings & Conditional Statements
-
-🟣 Completed
-
-03
-
-Loops
-
-🟣 Completed
-
-04
-
-Lists & Tuples
-
-🟣 Completed
-
-05
-
-Dictionaries & Sets
-
-🟣 Completed
-
-06
-
-Functions & Libraries
-
-🟣 Completed
-
-07
-
-NumPy & pandas
-
-🟣 Completed
-
-08
-
-Git & GitHub
-
-🟣 Completed
-
-📚 Key Learning Areas
+## 📚 Key Learning Areas
 
 Throughout this program, I have been developing my understanding of:
 
-Python fundamentals and data types
+- Python fundamentals and data types
+- Variables, operators, and expressions
+- Strings and conditional statements
+- Loops and iteration
+- Lists, tuples, dictionaries, and sets
+- Functions and Python libraries
+- Data handling using NumPy and pandas
+- Version control using Git and GitHub
 
-Variables, operators, and expressions
-
-Strings and conditional statements
-
-Loops and iteration
-
-Lists, tuples, dictionaries, and sets
-
-Functions and Python libraries
-
-Data handling using NumPy and pandas
-
-Version control using Git and GitHub
-
-🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
 <div align="center">
 
@@ -127,31 +78,36 @@ Version control using Git and GitHub
 
 </div>
 
-🎯 My Learning Approach
+## 🎯 My Learning Approach
 
-<table> <tr> <td width="50%">
+<table>
+<tr>
+<td width="50%">
 
-🌱 Learn
+### 🌱 Learn
 
 Understand programming concepts step by step and build a strong foundation.
 
 </td>
 <td width="50%">
 
-💻 Practice
+### 💻 Practice
 
 Complete coding exercises and apply concepts through practical assignments.
 
-</td> </tr> <tr> <td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-✨ Improve
+### ✨ Improve
 
 Learn from mistakes, develop problem-solving skills, and write cleaner code.
 
 </td>
 <td width="50%">
 
-📁 Document
+### 📁 Document
 
 Organise assignments, track progress, and maintain projects using GitHub.
 
@@ -159,25 +115,29 @@ Organise assignments, track progress, and maintain projects using GitHub.
 </tr>
 </table>
 
-🚀 What's Next?
+## 🚀 What's Next?
 
 My learning journey doesn't stop here!
 
 I aim to continue improving my Python programming skills, explore more advanced concepts, and work on practical projects that help me grow as a developer.
 
-🌐 Connect With Me
+## 🌐 Connect With Me
 
 <div align="center">
 
-<a href="https://github.com/mahnoorrasheed786"> <img src="https://img.shields.io/badge/GitHub-Mahnoor%20Rasheed-8E24AA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/> </a>
+<a href="https://github.com/mahnoorrasheed786">
+<img src="https://img.shields.io/badge/GitHub-Mahnoor%20Rasheed-8E24AA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+</a>
 
-<a href="https://www.linkedin.com/in/mahnoorrasheed52786/"> <img src="https://img.shields.io/badge/LinkedIn-Mahnoor%20Rasheed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/> </a>
+<a href="https://www.linkedin.com/in/mahnoorrasheed52786/">
+<img src="https://img.shields.io/badge/LinkedIn-Mahnoor%20Rasheed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile"/>
+</a>
 
 <br/><br/>
 
-💜 Every expert was once a beginner.
+## 👩‍💻 About This Repository
 
-Keep Learning • Keep Coding • Keep Growing
+**Keep Learning • Keep Coding • Keep Growing**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:CE93D8,50:8E24AA,100:4A148C&height=120&section=footer" width="100%"/>
 
