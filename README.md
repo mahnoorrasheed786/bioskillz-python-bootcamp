@@ -119,7 +119,7 @@ Organise assignments, track progress, and maintain projects using GitHub.
 
 My learning journey doesn't stop here!
 
-I aim to continue improving my Python programming skills, explore more advanced concepts, and work on practical projects that help me grow as a developer.
+I aim to continue improving my Python programming skills, explore more advanced concepts and work on practical projects that help me grow as a developer.
 
 ## 🌐 Connect With Me
 
