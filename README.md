@@ -9,7 +9,7 @@
 
 </div>
 
-## 💜 About This Repository
+## 👩‍💻 About This Repository
 
 Welcome to my Python Foundations learning repository!
 
@@ -135,7 +135,6 @@ I aim to continue improving my Python programming skills, explore more advanced 
 
 <br/><br/>
 
-## 👩‍💻 About This Repository
 
 **Keep Learning • Keep Coding • Keep Growing**
 
