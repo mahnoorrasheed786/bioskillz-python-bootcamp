@@ -1,5 +1,4 @@
- 
-<!-- Animated Header -->
+ <!-- Animated Header -->
 
 <div align="center">
 
@@ -134,7 +133,6 @@ I aim to continue improving my Python programming skills, explore more advanced 
 </a>
 
 <br/><br/>
-
 
 **Keep Learning • Keep Coding • Keep Growing**
 
