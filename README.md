@@ -1,4 +1,4 @@
-K<!-- Animated Header -->
+<!-- Animated Header -->
 
 <div align="center">
 
