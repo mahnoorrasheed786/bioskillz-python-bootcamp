@@ -14,7 +14,7 @@ Welcome to my Python Foundations learning repository!
 
 I'm **Mahnoor Rasheed**, a learner in the **BioSkillz CodeStart – Python Foundations Program (Batch 01)**.
 
-This repository contains my weekly Python assignments, programming exercises, and practical coding activities. It represents my learning journey as I build a strong foundation in Python programming through consistent practice and hands-on experience.
+This repository contains my weekly Python assignments, programming exercises and practical coding activities. It represents my learning journey as I build a strong foundation in Python programming through consistent practice and hands-on experience.
 
 My goal is to understand programming concepts, write clean and organised code, and continuously improve my problem-solving skills.
 
